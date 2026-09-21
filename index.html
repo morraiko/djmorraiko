@@ -1103,8 +1103,68 @@
         }
 
         .timeline-item-hidden {
-            display: none !important;
-            transition: opacity 0.3s ease;
+            display: none;
+            opacity: 0;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        .timeline-item-hidden.show {
+            display: block !important;
+            opacity: 1 !important;
+        }
+
+        /* Banner Noticia Internacional Chongqing */
+        .international-tour-alert {
+            background: linear-gradient(135deg, rgba(234, 179, 8, 0.15) 0%, rgba(202, 138, 4, 0.05) 100%);
+            border: 2px solid #eab308;
+            border-radius: 16px;
+            padding: 24px;
+            margin: 30px 0;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 10px 30px rgba(234, 179, 8, 0.15);
+        }
+
+        .intl-badge-icon {
+            font-size: 42px;
+            color: #eab308;
+            flex-shrink: 0;
+            animation: pulse 2s infinite;
+        }
+
+        .intl-details h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 22px;
+            color: #eab308;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .intl-tag-pill {
+            background: #eab308;
+            color: #000;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .intl-details p {
+            font-size: 15px;
+            color: var(--text-light);
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .intl-details em {
+            color: #fff;
+            font-weight: 500;
         }
 
         /* Language Selector styled exactly to match the theme */
@@ -1574,8 +1634,18 @@
                     </div>
                 </div>
 
-                <!-- OCTUBRE 2026 -->
-                <div class="timeline-item right">
+                <!-- OCTUBRE 2026 (CHINA) -->
+                <div class="timeline-item right" style="border-left-color: #eab308;">
+                    <div class="timeline-content" style="border: 2px solid rgba(234, 179, 8, 0.4); box-shadow: 0 10px 30px rgba(234, 179, 8, 0.15);">
+                        <span class="timeline-date" style="color: #eab308; font-weight: 700;"><i class="fa-solid fa-plane-departure"></i> Sábado 24 de Octubre 2026</span>
+                        <h3 class="timeline-title" style="color: #fff;"><i class="fa-solid fa-earth-asia" style="color: #eab308;"></i> Gira Internacional: Sala YUBRO (Chongqing, China 🇨🇳)</h3>
+                        <p class="timeline-desc">Hito histórico en la carrera de <strong>DJ Morraiko</strong>. Por primera vez en su trayectoria, la Fiesta Parda vuela a Asia para electrizar la mítica megalópolis china de <strong>Chongqing (重庆)</strong> en la prestigiosa <strong>Sala YUBRO</strong>. <em>"Nunca había pensado llegar tan lejos como DJ... llevar nuestros bombos, cumbias, vientos balcánicos y folktrónica al otro lado del planeta es un auténtico sueño hecho realidad."</em></p>
+                        <span class="timeline-badge" style="background: linear-gradient(135deg, #eab308, #ca8a04); color: #000; font-weight: 800;"><i class="fa-solid fa-star"></i> Gira Internacional China 2026</span>
+                    </div>
+                </div>
+
+                <!-- OCTUBRE 2026 (RESINA GROW) -->
+                <div class="timeline-item left">
                     <div class="timeline-content">
                         <span class="timeline-date">Sábado 3 de Octubre 2026</span>
                         <h3 class="timeline-title">XX Aniversario de Resina Grow</h3>
@@ -1584,28 +1654,28 @@
                     </div>
                 </div>
 
-                <!-- SEPTIEMBRE 2026 (26) -->
-                <div class="timeline-item left">
+                <!-- SEPTIEMBRE 2026 (BAR PACO HERVÁS) -->
+                <div class="timeline-item right">
                     <div class="timeline-content">
-                        <span class="timeline-date">Sábado 26 de Septiembre 2026</span>
-                        <h3 class="timeline-title">Clausura Jornadas de Salud Mental - Ateneo Libertario de Hervás</h3>
-                        <p class="timeline-desc">Sesión musical de clausura para las Jornadas de Salud Mental organizadas por el Ateneo Libertario de Hervás. Un espacio de encuentro comunitario, cultura crítica, música comprometida y convivencia en el Valle del Ambroz.</p>
-                        <span class="timeline-badge">Ateneo Libertario & Cultura</span>
+                        <span class="timeline-date">Sábado 26 de Septiembre 2026 (Desde las 23:00h)</span>
+                        <h3 class="timeline-title">Bar Paco (Hervás) • Fin de Jornadas "Contra las Cuerdas"</h3>
+                        <p class="timeline-desc">¡Pura Fiesta Loca & Cucurrucu Fest! Tras la suspensión burocrática del día 16, volvemos a Hervás con el doble de ganas para clausurar las <strong>IV Jornadas Contra las Cuerdas</strong> (Ateneo Libertario) en el mítico <strong>Bar Paco</strong>. Cumbia, Ska, Balkan y Dancehall con entrada libre.</p>
+                        <span class="timeline-badge">Fiesta Loca & Cucurrucu Fest</span>
                     </div>
                 </div>
 
-                <!-- SEPTIEMBRE 2026 (16) -->
-                <div class="timeline-item right">
-                    <div class="timeline-content">
-                        <span class="timeline-date">Miércoles 16 de Septiembre 2026</span>
-                        <h3 class="timeline-title">Fiestas Patronales de Hervás (Cáceres)</h3>
-                        <p class="timeline-desc">Actuación especial dentro de las tradicionales Fiestas de Hervás. Pura Fiesta Parda, mestizaje, cumbia y ritmos balcánicos para llenar de energía y baile la noche festiva.</p>
-                        <span class="timeline-badge">Fiestas Populares</span>
+                <!-- SEPTIEMBRE 2026 (16) - CANCELADO POR MOTIVOS BUROCRÁTICOS -->
+                <div class="timeline-item left timeline-item-hidden" style="opacity: 0.7;">
+                    <div class="timeline-content" style="border-left: 4px solid #ef4444;">
+                        <span class="timeline-date" style="color: #ef4444; text-decoration: line-through;">Miércoles 16 de Septiembre 2026</span>
+                        <h3 class="timeline-title" style="color: #ef4444;">Fiestas Patronales de Hervás (Chozos Plaza de Toros)</h3>
+                        <p class="timeline-desc">Actuación cancelada por motivos burocráticos y administrativos ajenos por completo al DJ, al Chozo organizador y al Ayuntamiento. Todo el agradecimiento al pueblo de Hervás y al Chozo por su apoyo incondicional.</p>
+                        <span class="timeline-badge" style="background: rgba(239, 68, 68, 0.2); color: #f87171; border: 1px solid #ef4444;"><i class="fa-solid fa-ban"></i> CANCELADO POR MOTIVOS BUROCRÁTICOS</span>
                     </div>
                 </div>
 
                 <!-- SEPTIEMBRE 2026 (12) -->
-                <div class="timeline-item left">
+                <div class="timeline-item right timeline-item-hidden">
                     <div class="timeline-content">
                         <span class="timeline-date">Sábado 12 de Septiembre 2026 (Desde las 22:00h)</span>
                         <h3 class="timeline-title">B2B Mano a Mano con DJ Java - Bar El Chapuzón (Casas de Don Antonio)</h3>
@@ -1613,8 +1683,9 @@
                         <span class="timeline-badge">B2B & Piscina Party</span>
                     </div>
                 </div>
+
                 <!-- AGOSTO 2026 (28) -->
-                <div class="timeline-item right">
+                <div class="timeline-item left timeline-item-hidden">
                     <div class="timeline-content">
                         <span class="timeline-date">Viernes 28 de Agosto 2026 (23:00h)</span>
                         <h3 class="timeline-title">Pre-Grimalrock 2026 en La Taska (Casas de Millán)</h3>
@@ -2415,25 +2486,26 @@
         if (toggleTimelineBtn) {
             toggleTimelineBtn.addEventListener('click', () => {
                 isTimelineExpanded = !isTimelineExpanded;
-                hiddenTimelineItems.forEach(item => {
+                const hiddenItems = document.querySelectorAll('.timeline-item-hidden');
+                hiddenItems.forEach(item => {
                     if (isTimelineExpanded) {
-                        item.style.display = 'block';
-                        // Efecto de fade in
-                        item.style.opacity = '0';
-                        setTimeout(() => {
-                            item.style.opacity = '1';
-                        }, 50);
+                        item.classList.add('show');
                     } else {
-                        item.style.display = 'none';
+                        item.classList.remove('show');
                     }
                 });
                 
                 if (isTimelineExpanded) {
                     toggleTimelineBtn.innerHTML = '<i class="fa-solid fa-clock"></i> Ver Menos';
                 } else {
-                    toggleTimelineBtn.innerHTML = `<i class="fa-solid fa-clock-rotate-left"></i> Ver Actuaciones Anteriores (+${hiddenTimelineItems.length})`;
+                    toggleTimelineBtn.innerHTML = `<i class="fa-solid fa-clock-rotate-left"></i> Ver Actuaciones Anteriores (+${hiddenItems.length})`;
                 }
             });
+            // Update button label initially with accurate count
+            const hiddenItemsInit = document.querySelectorAll('.timeline-item-hidden');
+            if (hiddenItemsInit.length > 0) {
+                toggleTimelineBtn.innerHTML = `<i class="fa-solid fa-clock-rotate-left"></i> Ver Actuaciones Anteriores (+${hiddenItemsInit.length})`;
+            }
         }
 
         // Trigger radar animation after load
